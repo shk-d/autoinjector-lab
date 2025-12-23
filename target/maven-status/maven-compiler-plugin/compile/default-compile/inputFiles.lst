@@ -1,0 +1,9 @@
+D:\projects\autoinjector-lab\src\main\java\org\example\beans\SomeBean.java
+D:\projects\autoinjector-lab\src\main\java\org\example\impl\OtherImpl.java
+D:\projects\autoinjector-lab\src\main\java\org\example\impl\SODoer.java
+D:\projects\autoinjector-lab\src\main\java\org\example\impl\SomeImpl.java
+D:\projects\autoinjector-lab\src\main\java\org\example\injector\AutoInjectable.java
+D:\projects\autoinjector-lab\src\main\java\org\example\injector\Injector.java
+D:\projects\autoinjector-lab\src\main\java\org\example\interfaces\SomeInterface.java
+D:\projects\autoinjector-lab\src\main\java\org\example\interfaces\SomeOtherInterface.java
+D:\projects\autoinjector-lab\src\main\java\org\example\Main.java
